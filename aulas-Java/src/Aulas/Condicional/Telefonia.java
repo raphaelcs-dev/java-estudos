@@ -1,4 +1,4 @@
-package EstruturaCondicional;
+package Aulas.Condicional;
 import java.util.Scanner;
 import java.util.Locale;
 

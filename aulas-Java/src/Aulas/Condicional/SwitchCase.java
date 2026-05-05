@@ -1,10 +1,10 @@
-package Aulas;
+package Aulas.Condicional;
 import java.util.Scanner;
 
 public class SwitchCase {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
-        System.out.println("Digite um numero: ");
+        System.out.println("Digite um numero, que mostrarei o dia correspondente na semana: ");
         int x = sc.nextInt();
         String dia;
 
