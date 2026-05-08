@@ -1,4 +1,4 @@
-package Aulas.Repeticao;
+package Aulas.Repeticao.While;
 import java.util.Scanner;
 public class While {
     public static void main(String[] args) {
