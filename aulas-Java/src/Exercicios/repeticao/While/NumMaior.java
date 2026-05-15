@@ -1,4 +1,4 @@
-package Exercicios.Repeticao.While;
+package Exercicios.repeticao.While;
 
 import java.util.Scanner;
 import java.util.Locale;

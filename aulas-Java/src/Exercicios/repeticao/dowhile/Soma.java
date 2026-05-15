@@ -1,4 +1,4 @@
-package Exercicios.Repeticao.DoWhile;
+package Exercicios.repeticao.dowhile;
 import java.util.Scanner;
 
 public class Soma {

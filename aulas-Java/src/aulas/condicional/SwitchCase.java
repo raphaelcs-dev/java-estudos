@@ -1,4 +1,4 @@
-package Aulas.Condicional;
+package aulas.condicional;
 import java.util.Scanner;
 
 public class SwitchCase {

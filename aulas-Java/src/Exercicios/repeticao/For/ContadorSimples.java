@@ -1,4 +1,4 @@
-package Exercicios.Repeticao.For;
+package Exercicios.repeticao.For;
 
 public class ContadorSimples {
     public static void main(String[] args){

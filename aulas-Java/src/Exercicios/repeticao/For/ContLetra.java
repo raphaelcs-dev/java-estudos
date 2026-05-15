@@ -1,4 +1,4 @@
-package Exercicios.Repeticao.For;
+package Exercicios.repeticao.For;
 
 import java.util.Scanner;
 

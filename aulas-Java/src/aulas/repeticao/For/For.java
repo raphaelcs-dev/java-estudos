@@ -1,4 +1,4 @@
-package Aulas.Repeticao.For;
+package aulas.repeticao.For;
 
 import java.util.Scanner;
 

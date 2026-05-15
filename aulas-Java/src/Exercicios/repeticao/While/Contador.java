@@ -1,4 +1,4 @@
-package Exercicios.Repeticao.While;
+package Exercicios.repeticao.While;
 
 public class Contador {
     public static void main(String[] args) {
